@@ -245,7 +245,7 @@ def preprocess_both_tables(
     company_df: pd.DataFrame,
     settings: Settings,
 ) -> tuple[pd.DataFrame, pd.DataFrame, dict[str, Any]]:
-    """Run Phase 3 on market + company frames; return stats dict for manifest."""
+    """Run preprocess on market + company frames; return stats dict for manifest."""
     use_emb = bool(settings.hf_embedding_model) and settings.embedding_dedupe_enabled
     m_df, m_stats = preprocess_article_table(
         market_df, settings, apply_embedding_dedupe=use_emb
@@ -263,7 +263,7 @@ def preprocess_both_tables(
 
 
 def reapply_preprocess_from_cache(settings: Settings) -> dict[str, Any] | None:
-    """Re-run Phase 3 on the Parquet snapshot under ``settings.cache_dir`` (no Finnhub calls)."""
+    """Re-run preprocess on the Parquet snapshot under ``settings.cache_dir`` (no Finnhub calls)."""
     from market_digest.cache import read_cache, write_cache
 
     bundle = read_cache(settings.cache_dir)

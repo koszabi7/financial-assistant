@@ -1,4 +1,4 @@
-"""Phase 5: LangChain + Ollama weekly market digest (bounded context, fixed Markdown shape)."""
+"""LangChain + Ollama weekly market digest (bounded context, fixed Markdown shape)."""
 
 from __future__ import annotations
 

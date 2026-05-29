@@ -1,4 +1,4 @@
-"""User-facing error formatting (Phase 8) — Finnhub HTTP, Ollama connectivity, and helpers."""
+"""User-facing error formatting: Finnhub HTTP, Ollama connectivity, and helpers."""
 
 from __future__ import annotations
 

@@ -1,4 +1,4 @@
-"""Phase 7: watchlist article sentiment via Ollama + LangChain, with SQLite cache."""
+"""Watchlist article sentiment via Ollama + LangChain, with SQLite cache."""
 
 from __future__ import annotations
 

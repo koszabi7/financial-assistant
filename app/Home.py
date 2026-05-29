@@ -164,10 +164,10 @@ def _enrich_card_summaries_with_progress(
     return out
 
 
-st.set_page_config(page_title="Market News Digest", layout="wide")
-st.title("Market News Digest")
+st.set_page_config(page_title="Financial Assistant", layout="wide")
+st.title("Financial Assistant")
 st.caption(
-    f"v{__version__} — Phase 8: logging, clearer API/Ollama errors, tests, headless fetch CLI"
+    f"Financial Assistant v{__version__}"
 )
 
 settings = load_settings()
@@ -332,7 +332,7 @@ elif page == "Ingestion":
     with col_b:
         reload_only = st.button("Reload cache from disk")
     with col_c:
-        reprocess = st.button("Re-run Phase 3 on cached data")
+        reprocess = st.button("Re-run preprocess on cached data")
 
     if fetch:
         if not settings.finnhub_api_key:
@@ -345,7 +345,7 @@ elif page == "Ingestion":
                     f"Cached **{result.manifest.market_row_count}** market rows and "
                     f"**{result.manifest.company_row_count}** company rows "
                     f"for {result.manifest.window_start_date} → {result.manifest.window_end_date} (UTC). "
-                    "Phase 3 dedupe + **importance_score** applied."
+                    "Deduplication and **importance_score** applied to cached rows."
                 )
             except Exception as exc:  # noqa: BLE001
                 st.error(format_finnhub_error(exc))
@@ -362,7 +362,7 @@ elif page == "Ingestion":
             if prep is None:
                 st.warning("No cache on disk to reprocess.")
             else:
-                st.success("Phase 3 re-applied; Parquet and manifest updated.")
+                st.success("Preprocess re-applied; Parquet and manifest updated.")
         except Exception as exc:  # noqa: BLE001
             st.exception(exc)
 

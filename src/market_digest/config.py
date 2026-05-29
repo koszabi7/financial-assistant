@@ -81,13 +81,13 @@ class Settings(BaseModel):
     )
     watchlist_path: Path = Field(
         default=Path("data/watchlist.json"),
-        description="JSON file with saved tickers (Phase 6)",
+        description="JSON file with saved tickers",
     )
     ollama_sentiment_temperature: float = Field(
         default=0.15,
         ge=0.0,
         le=1.0,
-        description="Temperature for watchlist sentiment classification (Phase 7)",
+        description="Temperature for watchlist sentiment classification",
     )
     ollama_card_summary_temperature: float = Field(
         default=0.2,

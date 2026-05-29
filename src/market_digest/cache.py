@@ -27,7 +27,7 @@ class IngestManifest(BaseModel):
     company_row_count: int
     preprocess: dict[str, Any] | None = Field(
         default=None,
-        description="Phase 3 stats (row drops, embedding model id, etc.)",
+        description="Preprocess stats (row drops, embedding model id, etc.)",
     )
 
 

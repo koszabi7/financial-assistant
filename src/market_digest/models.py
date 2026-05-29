@@ -26,7 +26,7 @@ class FinnhubNewsItem(BaseModel):
 
 
 class Article(BaseModel):
-    """Normalized article row (filled in Phase 2 ingestion)."""
+    """Normalized article row from ingestion."""
 
     model_config = ConfigDict(extra="ignore")
 

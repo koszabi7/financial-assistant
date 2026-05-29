@@ -1,4 +1,4 @@
-"""Persisted user watchlist (Phase 6) — JSON file with tickers and optional display names."""
+"""Persisted user watchlist: JSON file with tickers and optional display names."""
 
 from __future__ import annotations
 

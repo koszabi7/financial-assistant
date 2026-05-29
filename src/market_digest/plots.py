@@ -1,4 +1,4 @@
-"""Matplotlib helpers for corpus analytics (Phase 4)."""
+"""Matplotlib helpers for corpus analytics."""
 
 from __future__ import annotations
 

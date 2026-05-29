@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "market-digest"
 version = "0.1.0"
-description = "Market News Digest — Finnhub ingestion and Streamlit UI"
+description = "Financial Assistant — Finnhub ingestion and Streamlit UI"
 requires-python = ">=3.11"
 dependencies = [
   "certifi>=2024.0",

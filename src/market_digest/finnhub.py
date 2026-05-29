@@ -124,7 +124,7 @@ class FinnhubClient:
                 client.close()
 
     def market_news(self, category: MarketNewsCategory = "general") -> list[dict[str, Any]]:
-        """GET /news — not date-filtered by Finnhub; filter client-side in Phase 2."""
+        """GET /news — not date-filtered by Finnhub; filter client-side after fetch."""
         data = self._request("/news", {"category": category})
         if not isinstance(data, list):
             raise ValueError(f"Unexpected /news response: {type(data).__name__}")

@@ -1,4 +1,4 @@
-"""Optional corpus exploration: sentence embeddings + UMAP + k-means (Phase 4)."""
+"""Optional corpus exploration: sentence embeddings + UMAP + k-means."""
 
 from __future__ import annotations
 

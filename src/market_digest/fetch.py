@@ -1,4 +1,4 @@
-"""Headless Finnhub fetch into local Parquet cache (Phase 8 CLI)."""
+"""Headless Finnhub fetch into local Parquet cache (CLI)."""
 
 from __future__ import annotations
 
