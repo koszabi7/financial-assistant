@@ -1,0 +1,16 @@
+{
+  "entries": [
+    {
+      "ticker": "PANW",
+      "company_name": "Palo Alto Networks"
+    },
+    {
+      "ticker": "CEG",
+      "company_name": "Constellation Energy Corporation"
+    },
+    {
+      "ticker": "ETN",
+      "company_name": "Eaton"
+    }
+  ]
+}
